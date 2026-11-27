@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VoiceScholar AI - Accessible scholarship discovery for Indian students.">
+    <title>VoiceScholar AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        🎓 VoiceScholar <span>AI</span>
+        <small>Built for Bharat</small>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#scholarships">Scholarships</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button id="theme-btn">🌙 Dark Mode</button>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+
+        <span class="hero-tag">
+            Inclusive Education • Built for Bharat
+        </span>
+
+        <h1>
+            Your Voice.<br>
+            Your Education.<br>
+            <span>Your Opportunity.</span>
+        </h1>
+
+        <p>
+            Discover scholarships. Understand eligibility.
+            Unlock your future.
+        </p>
+
+        <a href="#assistant" class="primary-btn">
+            Find My Scholarship →
+        </a>
+
+        <div class="stats">
+
+            <div>
+                <h2>3</h2>
+                <p>Speech Languages</p>
+            </div>
+
+            <div>
+                <h2>5</h2>
+                <p>Scholarship Schemes</p>
+            </div>
+
+            <div>
+                <h2>Free</h2>
+                <p>Access for Everyone</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="categories">
+
+        <h2>Explore Scholarship Categories</h2>
+
+        <div class="category-buttons">
+
+            <button onclick="quickSearch('B.Tech')">
+                🎓 B.Tech
+            </button>
+
+            <button onclick="quickSearch('OBC')">
+                OBC
+            </button>
+
+            <button onclick="quickSearch('PwD disability')">
+                ♿ Disability
+            </button>
+
+            <button onclick="quickSearch('female student')">
+                👩 Girls Education
+            </button>
+
+            <button onclick="quickSearch('merit')">
+                🏆 Merit Based
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="assistant" id="assistant">
+
+        <h2>Find Your Scholarship</h2>
+
+        <p>Speak or type in your preferred language.</p>
+
+        <label for="language">Select Speech Language</label>
+
+        <select id="language">
+            <option value="en-IN">English</option>
+            <option value="hi-IN">हिन्दी</option>
+            <option value="te-IN">తెలుగు</option>
+        </select>
+
+        <button id="mic-btn" aria-label="Start voice search">
+            🎙️
+        </button>
+
+        <p id="status" role="status">
+            Tap the microphone to speak
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="search-input"
+                aria-label="Scholarship search"
+                placeholder="B.Tech OBC student income 2 lakh">
+
+            <button id="search-btn">
+                Search
+            </button>
+
+        </div>
+
+        <div class="controls">
+
+            <button id="stop-btn">
+                🔇 Stop Speaking
+            </button>
+
+            <button id="clear-btn">
+                Clear Search
+            </button>
+
+        </div>
+
+        <p class="example">
+            Try: "I am an OBC B.Tech student with
+            disability and family income 2 lakh."
+        </p>
+
+    </section>
+
+    <section id="profile" class="profile" hidden>
+
+        <h2>Detected Student Profile</h2>
+
+        <div class="profile-grid">
+
+            <div>
+                <span>🎓 Education</span>
+                <strong id="education">Not provided</strong>
+            </div>
+
+            <div>
+                <span>👤 Category</span>
+                <strong id="student-category">Not provided</strong>
+            </div>
+
+            <div>
+                <span>💰 Annual Income</span>
+                <strong id="income">Not provided</strong>
+            </div>
+
+            <div>
+                <span>♿ Disability</span>
+                <strong id="disability">Not provided</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="scholarships" class="results-section">
+
+        <h2>Recommended Scholarships</h2>
+
+        <p id="result-message" role="status">
+            Search to discover scholarship opportunities.
+        </p>
+
+        <div id="results"></div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>About VoiceScholar AI</h2>
+
+        <p>
+            A voice-first scholarship discovery platform
+            designed to reduce barriers to education
+            for Indian students.
+        </p>
+
+        <div class="feature-grid">
+
+            <article>
+                <div class="feature-icon">🎙️</div>
+                <h3>Voice First</h3>
+                <p>Discover scholarships simply by speaking.</p>
+            </article>
+
+            <article>
+                <div class="feature-icon">🌐</div>
+                <h3>Multilingual</h3>
+                <p>English, Hindi and Telugu speech support.</p>
+            </article>
+
+            <article>
+                <div class="feature-icon">♿</div>
+                <h3>Inclusive Education</h3>
+                <p>Designed to reduce accessibility barriers.</p>
+            </article>
+
+            <article>
+                <div class="feature-icon">📋</div>
+                <h3>Student Focused</h3>
+                <p>Understand criteria and prepare documents.</p>
+            </article>
+
+        </div>
+
+        <div class="disclaimer">
+
+            <h3>Privacy and Disclaimer</h3>
+
+            <p>
+                VoiceScholar AI does not maintain a database
+                of student profiles. Speech recognition may
+                process audio through your browser provider.
+            </p>
+
+            <p>
+                Recommendations are preliminary and do not
+                guarantee scholarship eligibility.
+            </p>
+
+            <p>
+                Scheme information is illustrative.
+                Verify current eligibility, benefits,
+                documents and deadlines on official portals.
+            </p>
+
+            <p>
+                Do not enter Aadhaar numbers, bank details
+                or other sensitive personal information.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>VoiceScholar AI</h3>
+    <p>Your Voice. Your Education. Your Opportunity.</p>
+    <p>Build for Bharat Hackathon 2026</p>
+    <small>Educational prototype • Not a government service</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
