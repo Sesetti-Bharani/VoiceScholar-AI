@@ -1,2 +1,97 @@
-# VoiceScholar-AI
-A muiltlingual voice-first scholarship discovery platform for indian students bulit for bharat hackthon 
+# 🎙️ VoiceScholar AI
+
+### Your Voice. Your Education. Your Opportunity.
+
+A voice-first scholarship discovery platform
+designed to make education accessible to Indian students.
+
+## 🏆 Hackathon
+
+- Event: Build for Bharat Hackathon 2026
+- Theme: Inclusive Education
+- Participation: Solo
+
+## 📌 Problem Statement
+
+Many Indian students miss scholarship opportunities
+because of language barriers, complicated application
+processes and limited awareness.
+
+## 💡 Our Solution
+
+VoiceScholar AI helps students discover potential
+scholarships by speaking in their preferred language.
+
+## 🚀 Features
+
+- Voice-based scholarship search
+- English, Hindi and Telugu speech support
+- Automatic student profile detection
+- Scholarship relevance ranking
+- Preliminary eligibility notices
+- Multilingual voice responses
+- Downloadable document checklists
+- Dark and light mode
+- Quick scholarship search
+- Responsive website design
+- Official scholarship portal links
+
+## 🛠️ Technology Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Web Speech API
+- Speech Synthesis API
+- Local Storage
+
+## ⚙️ How It Works
+
+1. Select your preferred language.
+2. Click the microphone button.
+3. Speak your scholarship requirements.
+4. The application processes your request.
+5. Relevant scholarship opportunities are displayed.
+6. The assistant reads the result count aloud.
+7. Download the required document checklist.
+
+## 📂 Project Structure
+
+VoiceScholar-AI/
+- index.html
+- style.css
+- script.js
+- README.md
+
+## 💻 How to Run
+
+1. Clone or download this repository.
+2. Open the project in VS Code.
+3. Install the Live Server extension.
+4. Open index.html using Live Server.
+5. Allow microphone permission in Chrome.
+
+## 🔒 Privacy
+
+Student profiles are not stored by the application.
+Speech recognition may use browser-provider services.
+Only the theme preference is saved locally.
+
+## ⚠️ Disclaimer
+
+This project uses rule-based scholarship matching.
+Recommendations do not guarantee eligibility.
+Verify requirements through official scholarship portals.
+
+## 🔮 Future Enhancements
+
+- Verified real-time scholarship database
+- AI-powered conversational assistant
+- Additional Indian languages
+- Scholarship deadline reminders
+- Advanced eligibility assessment
+
+## ❤️ Built for Bharat
+
+Making scholarship discovery more accessible,
+one voice at a time.
