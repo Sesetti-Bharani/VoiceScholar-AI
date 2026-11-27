@@ -1025,3 +1025,151 @@ function downloadChecklist(id) {
     }, 1000);
 
 }
+// Voice Response
+
+function speakResults(count) {
+
+    if (!("speechSynthesis" in window)) return;
+
+    let message;
+
+    if (language.value === "hi-IN") {
+        message = `${count} छात्रवृत्तियां मिली हैं।`;
+    } else if (language.value === "te-IN") {
+        message = `${count} స్కాలర్‌షిప్‌లు కనుగొనబడ్డాయి.`;
+    } else {
+        message = `${count} potential scholarships found.`;
+    }
+
+    const speech = new SpeechSynthesisUtterance(message);
+
+    speech.lang = language.value;
+    speech.rate = 0.9;
+
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(speech);
+}
+
+
+// Search Button
+
+searchBtn.addEventListener("click", findScholarships);
+
+
+// Enter Key Search
+
+searchInput.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+        event.preventDefault();
+        findScholarships();
+    }
+
+});
+
+
+// Voice Recognition
+
+const SpeechRecognition =
+    window.SpeechRecognition ||
+    window.webkitSpeechRecognition;
+
+if (SpeechRecognition) {
+
+    const recognition = new SpeechRecognition();
+
+    recognition.continuous = false;
+    recognition.interimResults = false;
+
+    micBtn.addEventListener("click", function() {
+
+        recognition.lang = language.value;
+
+        try {
+            recognition.start();
+        } catch (error) {
+            statusText.textContent = "Microphone already active.";
+        }
+
+    });
+
+    recognition.onstart = function() {
+
+        statusText.textContent = "Listening...";
+        micBtn.classList.add("listening");
+
+    };
+
+    recognition.onresult = function(event) {
+
+        const transcript =
+            event.results[0][0].transcript;
+
+        searchInput.value = transcript;
+
+        statusText.textContent = "Voice captured successfully.";
+
+        findScholarships();
+
+    };
+
+    recognition.onerror = function(event) {
+
+        statusText.textContent =
+            "Microphone error: " + event.error;
+
+        micBtn.classList.remove("listening");
+
+    };
+
+    recognition.onend = function() {
+
+        micBtn.classList.remove("listening");
+
+        if (statusText.textContent === "Listening...") {
+            statusText.textContent = "Tap the microphone to speak.";
+        }
+
+    };
+
+} else {
+
+    micBtn.disabled = true;
+
+    statusText.textContent =
+        "Voice recognition unavailable. Please type your query.";
+
+}
+
+
+// Stop Speaking
+
+function stopSpeaking() {
+
+    if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+    }
+
+}
+
+
+// Clear Search
+
+function clearSearch() {
+
+    stopSpeaking();
+
+    searchInput.value = "";
+    results.innerHTML = "";
+
+    resultMessage.textContent =
+        "Search using your voice to find scholarships.";
+
+    document.getElementById("profile").hidden = true;
+
+    statusText.textContent =
+        "Tap the microphone to speak.";
+
+    searchInput.focus();
+
+}
