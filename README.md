@@ -91,7 +91,98 @@ Verify requirements through official scholarship portals.
 - Scholarship deadline reminders
 - Advanced eligibility assessment
 
-## ❤️ Built for Bharat
 
-Making scholarship discovery more accessible,
-one voice at a time.
+## Live Demo
+
+https://sesetti-bharani.github.io/VoiceScholar-AI/
+
+## Run Using Docker
+
+Prerequisites: Docker and Docker Compose.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sesetti-Bharani/VoiceScholar-AI.git
+cd VoiceScholar-AI
+```
+
+Start the application:
+
+```bash
+docker compose up --build
+```
+
+Open the application:
+
+http://localhost:3000
+
+Stop the application:
+
+```bash
+docker compose down
+```
+
+## Project Statistics
+
+- HTML: 201 non-empty lines
+- CSS: 557 non-empty lines
+- JavaScript: 652 non-empty lines
+- Total: 1410 non-empty lines
+
+## Dependencies and Limitations
+
+- No paid API keys required.
+- No backend database required.
+- Uses browser-based speech recognition and synthesis.
+- Voice functionality depends on browser support.
+- Text search is available as a fallback.
+- Scholarship matching uses rule-based logic.
+- Eligibility recommendations require official verification.
+## Live Demo
+
+https://sesetti-bharani.github.io/VoiceScholar-AI/
+
+## Run Using Docker
+
+Prerequisites: Docker and Docker Compose.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sesetti-Bharani/VoiceScholar-AI.git
+cd VoiceScholar-AI
+```
+
+Start the application:
+
+```bash
+docker compose up --build
+```
+
+Open the application:
+
+http://localhost:3000
+
+Stop the application:
+
+```bash
+docker compose down
+```
+
+## Project Statistics
+
+- HTML: 201 non-empty lines
+- CSS: 557 non-empty lines
+- JavaScript: 652 non-empty lines
+- Total: 1410 non-empty lines
+
+## Dependencies and Limitations
+
+- No paid API keys required.
+- No backend database required.
+- Uses browser-based speech recognition and synthesis.
+- Voice functionality depends on browser support.
+- Text search is available as a fallback.
+- Scholarship matching uses rule-based logic.
+- Eligibility recommendations require official verification.
